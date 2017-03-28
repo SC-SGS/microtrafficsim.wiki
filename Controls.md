@@ -1,5 +1,7 @@
 This page details the keyboard and mouse-controls for the specific components of this program, as well as the main _UI_, _Map Viewer Example_, and the _Simulation Example_.
 
+**Note:** As of now, some of the described functionality may only be available in the `wip/serialization` branch.
+
 # Common Controls
 ## Movement
 
