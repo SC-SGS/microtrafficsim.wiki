@@ -37,4 +37,12 @@ The Property Window can be used to change specific properties of the selected ar
 
 ## Map Viewer Example
 
+|                      Input                     | Action                                |
+|:----------------------------------------------:|---------------------------------------|
+| <kbd>Escape</kbd> or <kbd>Q</kbd>              | Close application                     |
+| <kbd>W</kbd> or <kbd>Ctrl</kbd> + <kbd>S</kbd> | Save map as binary file               |
+| <kbd>E</kbd> or <kbd>Ctrl</kbd> + <kbd>O</kbd> | Open OpenStreetMap XML or binary file |
+
+## Simulation Example
+
 **TODO**
