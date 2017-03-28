@@ -47,4 +47,11 @@ The Property Window can be used to change specific properties of the selected ar
 
 ## Simulation Example
 
-**TODO**
+|                      Input                     | Action                                |
+|:----------------------------------------------:|---------------------------------------|
+| <kbd>Escape</kbd> or <kbd>Q</kbd>              | Close application                     |
+| <kbd>W</kbd> or <kbd>Ctrl</kbd> + <kbd>S</kbd> | Save map as binary file               |
+| <kbd>E</kbd> or <kbd>Ctrl</kbd> + <kbd>O</kbd> | Open OpenStreetMap XML or binary file |
+| <kbd>Space</kbd>                               | Run/Pause simulation                  |
+| <kbd>&rightarrow;</kbd>                        | Advance simulation one step           |
+| <kbd>R</kbd>                                   | Reset simulation                      |
