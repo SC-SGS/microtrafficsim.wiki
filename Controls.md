@@ -37,7 +37,7 @@ The Property Window can be used to change specific properties of the selected ar
 
 |          Input          | Action                      |
 |:-----------------------:|-----------------------------|
-| <kbd>M</kbd>            | Load map                    |
+| <kbd>M</kbd>            | Open OpenStreetMap XML file |
 | <kbd>N</kbd>            | Create new scenario         |
 | <kbd>,</kbd>            | Update current scenario     |
 | <kbd>Space</kbd>        | Run/Pause simulation        |
