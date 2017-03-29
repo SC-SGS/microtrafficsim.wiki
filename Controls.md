@@ -35,13 +35,13 @@ The Property Window can be used to change specific properties of the selected ar
 # Interface Specific Controls
 ## Main UI
 
-|          Input          | Action                                                              |
-|:-----------------------:|---------------------------------------------------------------------|
-| <kbd>M</kbd>            | Load/ask for interrupting parsing a map                             |
-| <kbd>N</kbd>            | Open window for setting parameters of a new scenario                |
-| <kbd>,</kbd>            | Open window for updating parameters of a currently running scenario |
-| <kbd>Space</kbd>        | Run/Pause simulation                                                |
-| <kbd>&rightarrow;</kbd> | Advance simulation one step                                         |
+|          Input          | Action                      |
+|:-----------------------:|-----------------------------|
+| <kbd>M</kbd>            | Load map                    |
+| <kbd>N</kbd>            | Create new scenario         |
+| <kbd>,</kbd>            | Update current scenario     |
+| <kbd>Space</kbd>        | Run/Pause simulation        |
+| <kbd>&rightarrow;</kbd> | Advance simulation one step |
 
 ## Map Viewer Example
 
