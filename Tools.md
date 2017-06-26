@@ -7,7 +7,8 @@ usage: exfmtconv
  -c,--clip <MINLAT;MINLON;MAXLAT;MAXLON>   Clip to specified bounds
  -h,--help                                 Print this message
  -i,--input <IN_FILE>                      Input file
- -m,--multilane <MULTILANE>                Enable or disable multi-lane output (defaults to true)
+ -m,--multilane <MULTILANE>                Enable or disable multi-lane
+                                           output (defaults to true)
  -o,--output <OUT_FILE>                    Output file
 ```
 
@@ -15,10 +16,10 @@ Note, that when using this via gradle, you have to specify the arguments using `
 
 ```
 exfmtconv \
-    -i baden-wuerttemberg.osm \
-    -o tuebingen-stuttgart-singlelane.mtsmap \
-    -c 48.3489;8.7369;48.8656;9.4338 \
-    -m false
+  -i baden-wuerttemberg.osm \
+  -o tuebingen-stuttgart-singlelane.mtsmap \
+  -c 48.3489;8.7369;48.8656;9.4338 \
+  -m false
 ```
 
 or, using gradle in the root-directory of the project:
@@ -26,8 +27,8 @@ or, using gradle in the root-directory of the project:
 
 ```
 gradle :tools:exfmtconv:run -Dexec.args=" \
-    -i baden-wuerttemberg.osm \
-    -o tuebingen-stuttgart-singlelane.mtsmap \
-    -c 48.3489;8.7369;48.8656;9.4338 \
-    -m false"
+  -i baden-wuerttemberg.osm \
+  -o tuebingen-stuttgart-singlelane.mtsmap \
+  -c 48.3489;8.7369;48.8656;9.4338 \
+  -m false"
 ```
