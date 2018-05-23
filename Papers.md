@@ -25,4 +25,4 @@ We base this approach on the well known Nagel-Schreckenberg model which we later
 *Please consider: The only appearance of the word "evaluation" is
 misspelled as "evacuation", which could be a word you are looking for.
 Furthermore, due to an implementation bug, unfortunately our examples
-in the following paper are wrong. Theory is correct.*
+in this paper are wrong. Theory is correct.*
