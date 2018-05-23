@@ -1,7 +1,7 @@
 1) [Home](https://github.com/sgs-us/microtrafficsim/wiki/Home)  
 1) [Usage](https://github.com/sgs-us/microtrafficsim/wiki/Usage)  
-    1) Setup, Demonstration and Examples
-    1) Controls
+    1) [Setup, Demonstration and Examples](https://github.com/sgs-us/microtrafficsim/wiki/Usage#setup-demonstration-and-examples)
+    1) [Controls](https://github.com/sgs-us/microtrafficsim/wiki/Usage#controls)
 1) [Validation](https://github.com/sgs-us/microtrafficsim/wiki/Validation)  
     1) [Determinism](https://github.com/sgs-us/microtrafficsim/wiki/Validation#Determinism)
 1) [Tools](https://github.com/sgs-us/microtrafficsim/wiki/Tools)  
