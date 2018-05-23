@@ -1,0 +1,19 @@
+The project started in the end of 2015 as a student project.
+This page honors the workers of this project, sorted by their last names.
+
+__[Fabian Franzelin](https://github.com/fabianfranzelin)__  
+has been the project's supervisor for the first 2 years helping in monthly/weekly meetings with advices and his experience.
+
+__[Maximilian Luz](https://github.com/qzed)__  
+is part of the team since beginning.
+He has written the OSM parser, the serialization core and he is the visualization guy.
+And not only that, Max knows *a lot* of programming in general.
+
+__[Dominic Parga Cacheiro](https://github.com/dominicparga)__  
+has worked in the team for the first 2 years.
+As well as managing organizational work, he has developed and improved the vehicle/traffic logic (multilanes) and shortest path algorithms.
+He also implements the user interface and has written his [bachelor thesis](https://github.com/sgs-us/microtrafficsim/wiki/Papers#Quantifizierung-von-Unsicherheiten-in-mikroskopischer-Verkehrssimulation) with this project.
+
+__[Jan-Oliver Schmidt](https://github.com/joe14159)__  
+has been part of the team in the very first 6 months.
+He worked at the single-laned traffic logic, the shortest path algorithms (especially A-star) and [first paper](https://github.com/sgs-us/microtrafficsim/wiki/Papers#Microscopic-Traffic-Simulation).

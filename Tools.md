@@ -1,4 +1,4 @@
-# exfmtconv
+## exfmtconv
 
 Converter to convert OpenStreetMap XML (.osm) files to the custom ExchangeFormat we use. This converter supports clipping and reduction of lanes to one per direction. The full list of arguments can be seen by specifying `-h` or `--help`:
 

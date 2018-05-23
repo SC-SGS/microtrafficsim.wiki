@@ -1,0 +1,100 @@
+## Setup, Demonstration and Examples
+
+Demonstrations and examples can be executed using `gradle`.
+All OpenStreetMap (OSM) files need to be in the OSM XML format, as, for example, provided by the [OpenStreetMap web interface](https://www.openstreetmap.org).
+If your file is too large for OSM, you can use our python-script to download it (`osm_get_xml.py`).
+A (somewhat) stable demonstration can be executed from the `master`-branch (see Main UI).
+
+
+### Main UI
+
+The main UI provides an overview of the simulation.
+The scenario is currently fixed (random routes), however various simulation parameters, as well as the number of vehicles and the used map, can be adjusted
+
+```shell
+./gradlew :microtrafficsim-ui:run
+```
+
+
+### Fixed Simulation Example
+The fixed simulation example features a fixed scenario and fixed parameters, It represents a former state of development, therefore the simulation parameters can't be changed without changing code.
+It can be executed using
+```shell
+./gradlew :examples:simulation:run -Dexec.args="<path to OSM-XML file>"
+```
+
+
+### Map-Viewer Example
+The map-viewer example can be executed using
+```shell
+./gradlew :examples:mapviewer:run -Dexec.args="<path to OSM-XML file>"
+```
+
+
+
+## Controls
+
+This chapter details the keyboard and mouse-controls for the specific components of this program, as well as the main _UI_, _Map Viewer Example_, and the _Simulation Example_.
+
+**Note:** As of now, some of the described functionality may only be available in the `wip/serialization` branch.
+
+### Common Controls: Movement
+
+|                         Input                        | Action   |
+|:----------------------------------------------------:|----------|
+| <kbd>Right Mouse Down</kbd> + <kbd>Mouse Drag</kbd>  | Move map |
+| <kbd>Middle Mouse Down</kbd> + <kbd>Mouse Drag</kbd> | Move map |
+
+### Components and Overlays: Scenario Area Overlay
+#### Selection
+
+Pressing <kbd>Ctrl</kbd> in combination with any of the following input options will keep the previously selected elements selected, not doing so will reset the selection.
+Vertices can only be selected (and modified) after the respective area has been selected.
+
+| Input                                                                          | Action                                                  |
+|:------------------------------------------------------------------------------:|---------------------------------------------------------|
+| <kbd>Right Mouse Click</kbd>                                                   | Select area or vertex of (selected) area beneath cursor |
+| <kbd>Left Mouse Down</kbd> + <kbd>Mouse Drag</kbd> + <kbd>Mouse Release</kbd>  | Select multiple areas using a selection-rectangle       |
+
+#### Area and Vertex Modification
+
+The Property Window can be used to change specific properties of the selected areas.
+It will open automatically upon selection.
+
+| Input | Action |
+|:-----:|--------|
+| <kbd>Right Mouse Down</kbd> + <kbd>Mouse Drag</kbd> | Move the vertex beneath the cursor (if any) and reset selection |
+| <kbd>Ctrl</kbd> + <kbd>Right Mouse Down</kbd> + <kbd>Mouse Drag</kbd> | Move the selected areas (if the cursor is over an area) or the selected vertices (if cursor is over a vertex), keep selection |
+| <kbd>Shift</kbd> + <kbd>Right Mouse Click</kbd> | Create a new vertex, either starting a new area or adding it to an existing area if the cursor is close to the edge of a selected area (indicated) |
+| <kbd>Delete</kbd> | Remove selected vertices, if any, else remove selected areas (if any). Any area with less than 3 vertices will be removed automatically |
+
+### Interface Specific Controls: Main UI
+
+|          Input          |            Action           |
+|:-----------------------:|-----------------------------|
+| <kbd>M</kbd>            | Open OpenStreetMap XML file |
+| <kbd>N</kbd>            | Create new scenario         |
+| <kbd>,</kbd>            | Update current scenario     |
+| <kbd>Space</kbd>        | Run/Pause simulation        |
+| <kbd>&rightarrow;</kbd> | Advance simulation one step |
+
+### Interface Specific Controls: Map Viewer Example
+
+|                      Input                     |                 Action                |
+|:----------------------------------------------:|---------------------------------------|
+| <kbd>Esc</kbd> or <kbd>Q</kbd>                 | Close application                     |
+| <kbd>W</kbd> or <kbd>Ctrl</kbd> + <kbd>S</kbd> | Save map as binary file               |
+| <kbd>E</kbd> or <kbd>Ctrl</kbd> + <kbd>O</kbd> | Open OpenStreetMap XML or binary file |
+| <kbd>C</kbd>                                   | Reset (center) view                   |
+
+### Interface Specific Controls: Simulation Example
+
+|                      Input                     |                 Action                |
+|:----------------------------------------------:|---------------------------------------|
+| <kbd>Esc</kbd> or <kbd>Q</kbd>                 | Close application                     |
+| <kbd>W</kbd> or <kbd>Ctrl</kbd> + <kbd>S</kbd> | Save map as binary file               |
+| <kbd>E</kbd> or <kbd>Ctrl</kbd> + <kbd>O</kbd> | Open OpenStreetMap XML or binary file |
+| <kbd>C</kbd>                                   | Reset (center) view                   |
+| <kbd>Space</kbd>                               | Run/Pause simulation                  |
+| <kbd>&rightarrow;</kbd>                        | Advance simulation one step           |
+| <kbd>R</kbd>                                   | Reset simulation                      |
