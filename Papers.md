@@ -16,10 +16,15 @@ Im Anschluss wird auf Implementierungsdetails eingegangen und das Modell mit rea
 
 ## [Microscopic Traffic Simulation](https://www.informatik.uni-stuttgart.de/studium/interessierte/bsc-studiengaenge/informatik/projekt-inf/2016-06-03/Gruppe_5.pdf)
 
+---
+
+*Please consider: Due to an implementation bug (now fixed), unfortunately our measurement plots of the evacuation scenario in this paper are wrong.
+Theory and other figures are correct.*
+
+---
+
 Mobility plays a huge role in modern society and is the reason for the necessity of a well developed and carefully planned infrastructure.
 Unfortunately, the volume of traffic is irregular and its flow is influenced on certain, hardly controllable parameters (such as weather) which leads to the occurance of traffic jams.
 Observing reasons for the emergence of such phenomneas in reality is difficult, trying to predict bottlenecks on planned streets without a simulation almost impossible.
 This paper deals with an approach to a real-time microscopic traffic simulation, based on OpenStreetMap data and single-laned streets.
 We base this approach on the well known Nagel-Schreckenberg model which we later extend, and will focus on explaining the logic at crossroads.
-
-*Please consider: Due to an implementation bug (now fixed), unfortunately our measurement plots of the evacuation scenario in this paper are wrong. Theory and other figures are correct.*
