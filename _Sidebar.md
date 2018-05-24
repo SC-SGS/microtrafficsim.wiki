@@ -8,5 +8,3 @@
     1) [exfmtconv](https://github.com/sgs-us/microtrafficsim/wiki/Tools#exfmtconv)  
 1) [Credits](https://github.com/sgs-us/microtrafficsim/wiki/Credits)  
 1) [Papers](https://github.com/sgs-us/microtrafficsim/wiki/Papers)  
-    1) [Quantifizierung von Unsicherheiten in mikroskopischer Verkehrssimulation](https://github.com/sgs-us/microtrafficsim/wiki/papers#quantifizierung-von-unsicherheiten-in-mikroskopischer-verkehrssimulation)  
-    1) [Microscopic Traffic Simulation](https://github.com/sgs-us/microtrafficsim/wiki/Papers#microscopic-traffic-simulation)  
