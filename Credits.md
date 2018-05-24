@@ -12,8 +12,8 @@ And not only that, Maximilian knows *a lot* of programming in general.
 __[Dominic Parga Cacheiro](https://github.com/dominicparga)__  
 has worked in the team for the first 2 years.
 As well as managing organizational work, he has developed and improved the vehicle/traffic logic (multilanes) and shortest path algorithms.
-He also implemented the user interface and has written his [bachelor thesis](https://github.com/sgs-us/microtrafficsim/wiki/Papers#Quantifizierung-von-Unsicherheiten-in-mikroskopischer-Verkehrssimulation) with this project.
+He also implemented the user interface and has written his [bachelor thesis](https://github.com/sgs-us/microtrafficsim/wiki/Papers#quantifizierung-von-unsicherheiten-in-mikroskopischer-verkehrssimulation) with this project.
 
 __[Jan-Oliver Schmidt](https://github.com/joe14159)__  
 has been part of the team in the very first 6 months.
-He worked at the single-laned traffic logic, the shortest path algorithms (especially A-star) and [first paper](https://github.com/sgs-us/microtrafficsim/wiki/Papers#Microscopic-Traffic-Simulation).
+He worked at the single-laned traffic logic, the shortest path algorithms (especially A-star) and [first paper](https://github.com/sgs-us/microtrafficsim/wiki/Papers#microscopic-traffic-simulation).
