@@ -22,7 +22,4 @@ Observing reasons for the emergence of such phenomneas in reality is difficult, 
 This paper deals with an approach to a real-time microscopic traffic simulation, based on OpenStreetMap data and single-laned streets.
 We base this approach on the well known Nagel-Schreckenberg model which we later extend, and will focus on explaining the logic at crossroads.
 
-*Please consider: The only appearance of the word "evaluation" is
-misspelled as "evacuation", which could be a word you are looking for.
-Furthermore, due to an implementation bug, unfortunately our examples
-in this paper are wrong. Theory is correct.*
+*Please consider: Due to an implementation bug (now fixed), unfortunately our measurement plots of the evacuation scenario in this paper are wrong. Theory and other figures are correct.*
