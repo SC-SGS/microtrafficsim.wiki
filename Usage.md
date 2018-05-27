@@ -1,3 +1,12 @@
+## Requirements
+
+* `Gradle 4.7`  
+_Note: Gradle doesn't need to be installed if the projects `gradle wrapper` is used instead._
+* `Java 1.8.0_172`  
+_Note: With higher Java version on our systems, the software doesn't run without exceptions.
+So setting the `JAVA_HOME` variable accordingly is recommended._
+
+
 ## Setup, Demonstration and Examples
 
 Demonstrations and examples can be executed using `gradle`.
