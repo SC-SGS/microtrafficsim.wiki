@@ -1,5 +1,5 @@
 This section is intended to inform developers and interested parties about implementation details.
-Obviously, it is not finished yet, but it is growing.
+It is not finished yet, but it is growing.
 
 
 ## Serialization
