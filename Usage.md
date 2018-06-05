@@ -4,7 +4,9 @@
 _Note: Gradle doesn't need to be installed if the project's `gradle wrapper` is used instead._
 * `Java 1.8.0_172`  
 _Note: With higher Java version on our systems, the software doesn't run without exceptions.
-So setting the `JAVA_HOME` variable accordingly is recommended._
+So setting the `JAVA_HOME` variable accordingly is recommended.
+You can check the version used by gradle with `./gradlew -version`.
+The entry `JVM` depends on your `JAVA_HOME` variable._
 
 
 ## Setup, Demonstration and Examples
@@ -27,6 +29,7 @@ The scenario is currently fixed (random routes), however various simulation para
 
 
 ### Fixed Simulation Example
+
 The fixed simulation example features a fixed scenario and fixed parameters, It represents a former state of development, therefore the simulation parameters can't be changed without changing code.
 It can be executed using
 ```shell
@@ -35,11 +38,11 @@ It can be executed using
 
 
 ### Map-Viewer Example
+
 The map-viewer example can be executed using
 ```shell
 ./gradlew :examples:mapviewer:run -Dexec.args="<path to OSM-XML file>"
 ```
-
 
 
 ## Controls
@@ -48,6 +51,7 @@ This chapter details the keyboard and mouse-controls for the specific components
 
 **Note:** As of now, some of the described functionality may only be available in the `wip/serialization` branch.
 
+
 ### Common Controls: Movement
 
 |                         Input                        | Action   |
@@ -55,7 +59,9 @@ This chapter details the keyboard and mouse-controls for the specific components
 | <kbd>Right Mouse Down</kbd> + <kbd>Mouse Drag</kbd>  | Move map |
 | <kbd>Middle Mouse Down</kbd> + <kbd>Mouse Drag</kbd> | Move map |
 
+
 ### Components and Overlays: Scenario Area Overlay
+
 #### Selection
 
 Pressing <kbd>Ctrl</kbd> in combination with any of the following input options will keep the previously selected elements selected, not doing so will reset the selection.
@@ -65,6 +71,7 @@ Vertices can only be selected (and modified) after the respective area has been 
 |:------------------------------------------------------------------------------:|---------------------------------------------------------|
 | <kbd>Right Mouse Click</kbd>                                                   | Select area or vertex of (selected) area beneath cursor |
 | <kbd>Left Mouse Down</kbd> + <kbd>Mouse Drag</kbd> + <kbd>Mouse Release</kbd>  | Select multiple areas using a selection-rectangle       |
+
 
 #### Area and Vertex Modification
 
@@ -78,6 +85,7 @@ It will open automatically upon selection.
 | <kbd>Shift</kbd> + <kbd>Right Mouse Click</kbd> | Create a new vertex, either starting a new area or adding it to an existing area if the cursor is close to the edge of a selected area (indicated) |
 | <kbd>Delete</kbd> | Remove selected vertices, if any, else remove selected areas (if any). Any area with less than 3 vertices will be removed automatically |
 
+
 ### Interface Specific Controls: Main UI
 
 |          Input          |            Action           |
@@ -88,6 +96,7 @@ It will open automatically upon selection.
 | <kbd>Space</kbd>        | Run/Pause simulation        |
 | <kbd>&rightarrow;</kbd> | Advance simulation one step |
 
+
 ### Interface Specific Controls: Map Viewer Example
 
 |                      Input                     |                 Action                |
@@ -96,6 +105,7 @@ It will open automatically upon selection.
 | <kbd>W</kbd> or <kbd>Ctrl</kbd> + <kbd>S</kbd> | Save map as binary file               |
 | <kbd>E</kbd> or <kbd>Ctrl</kbd> + <kbd>O</kbd> | Open OpenStreetMap XML or binary file |
 | <kbd>C</kbd>                                   | Reset (center) view                   |
+
 
 ### Interface Specific Controls: Simulation Example
 
