@@ -14,7 +14,7 @@ The entry `JVM` depends on your `JAVA_HOME` variable._
 Demonstrations and examples can be executed using `gradle`.
 This project contains a `gradle wrapper` file, so you don't need to install it.
 All OpenStreetMap (OSM) files need to be in the OSM XML format, as, for example, provided by the [OpenStreetMap web interface](https://www.openstreetmap.org).
-If your file is too large for OSM, you can use our python-script to download it (`osm_get_xml.py`).
+If your file is too large for OSM, you can use our python-script to download it (`scripts/osm_get_xml.py`).
 A (somewhat) stable demonstration can be executed from the `master`-branch (see Main UI).
 
 
