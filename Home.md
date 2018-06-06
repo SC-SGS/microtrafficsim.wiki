@@ -23,6 +23,10 @@ Determinism is an example for an property that should be well defined.
 `Tools` is a collection of explanations for tools, which are used in the project.
 Some tools are part of this project.
 
+If you are a developer or just interested in more details about the source code, you can take a look at `Implementation Details`.
+This section gives you explanations about important or fundamental code snippets.
+This section is not huge yet, but it is growing.
+
 In `Credits`, you can read about current and former workers of the project and their contribution to it.
 
 Last but not least, some `papers` appeared in connection to this project.
