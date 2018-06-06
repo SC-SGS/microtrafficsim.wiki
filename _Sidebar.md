@@ -10,6 +10,7 @@
 1) [Implementation Details][website_impl_details]
     1) [Serialization][website_serialization]
     1) [Critical Zone at crossroads][website_critical_zone]
+    1) [Traffic Jam Inversion][website_traffic_jam_inversion]
 1) [Credits][website_credits]
 1) [Papers][website_papers]
 
@@ -28,5 +29,6 @@
 [website_impl_details]: https://github.com/sgs-us/microtrafficsim/wiki/Implementation-Details
 [website_serialization]: https://github.com/sgs-us/microtrafficsim/wiki/Implementation-Details#serialization
 [website_critical_zone]: https://github.com/sgs-us/microtrafficsim/wiki/Implementation-Details#critical-zone-at-crossroads
+[website_traffic_jam_inversion]: https://github.com/sgs-us/microtrafficsim/wiki/Implementation-Details#traffic-jam-inversion
 [website_credits]: https://github.com/sgs-us/microtrafficsim/wiki/Credits
 [website_papers]: https://github.com/sgs-us/microtrafficsim/wiki/Papers
