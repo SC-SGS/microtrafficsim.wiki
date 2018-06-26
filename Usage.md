@@ -12,6 +12,7 @@ The entry `JVM` depends on your `JAVA_HOME` variable._
 ## Setup, Demonstration and Examples
 
 Demonstrations and examples can be executed using `gradle`.
+Only exception is the [1D python example](https://github.com/sgs-us/microtrafficsim/tree/master/examples/circlestreet1D), which can be started using python.
 This project contains a `gradle wrapper` file, so you don't need to install it.
 All OpenStreetMap (OSM) files need to be in the OSM XML format, as, for example, provided by the [OpenStreetMap web interface](https://www.openstreetmap.org).
 If your file is too large for OSM, you can use our python-script to download it (`scripts/osm_get_xml.py`).
