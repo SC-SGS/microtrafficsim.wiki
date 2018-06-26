@@ -20,8 +20,8 @@ def accelerate():
     v = min(v + 1, v_max)
 
 def brake():
-    distance = front.pos - pos
-    v = min(distance, v)
+    distance = front_vehicle.pos - pos
+    v = min(distance - 1, v)
 
 def dawdle():
     if random() < p:
