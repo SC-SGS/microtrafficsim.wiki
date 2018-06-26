@@ -4,14 +4,32 @@ It is not finished yet, but it is growing.
 
 ## Nagel-Schreckenberg-Model
 
-The simulation bases on the Nagel-Schreckenberg-Model.
+The simulation bases on the `Nagel-Schreckenberg-Model`.
 The basic model describes a cellular automaton, where the streets are divided into cells of length `7.5 m`.
 If one time step is defined as one second, the discrete velocities for vehicles are more or less the same as the allowed velocities in real traffic:
-* `1 cps = 27 km/h`
-* `2 cps = 54 km/h`
-* `3 cps = 81 km/h`
-* `4 cps = 108 km/h`
-* `5 cps = 135 km/h`
+```
+`1 cps = 27 km/h`
+`2 cps = 54 km/h`
+`3 cps = 81 km/h`
+`4 cps = 108 km/h`
+`5 cps = 135 km/h`
+```
+With these values, the model describes four transitional steps:
+```python
+def accelerate():
+    v = min(v + 1, v_max)
+
+def brake():
+    distance = front.pos - pos
+    v = min(distance, v)
+
+def dawdle():
+    if random() < p:
+        v = max(v - 1, 0)
+
+def move():
+    # move vehicle in street data structure
+```
 
 For this simulation, the basic model is expanded by `crossing logic`, `multilane logic` and `individual driver behaviour`.
 Details can be found [in the linked papers](https://github.com/sgs-us/microtrafficsim/wiki/Papers).
