@@ -9,7 +9,7 @@ You can check the version used by gradle with `./gradlew -version`.
 The entry `JVM` depends on your `JAVA_HOME` variable._
 * `python3`  
 _Note: Only needed for python scripts.
-Additional python packages may be required as well depending on the executed script._
+Additional python packages may be required depending on the executed script._
 
 
 ## Setup, Demonstration and Examples
@@ -17,7 +17,7 @@ Additional python packages may be required as well depending on the executed scr
 Demonstrations and examples can be executed using `gradle`.
 This project contains a `gradle wrapper` file, so you don't need to install it.
 All OpenStreetMap (OSM) files need to be in the OSM XML format, as, for example, provided by the [OpenStreetMap web interface](https://www.openstreetmap.org).
-If your file is too large for OSM, you can use our python-script to download it (`scripts/osm_get_xml.py`).
+The python tool `osmloader` can be used to download such map files (e.g. if your file is too large for OSM), but the OSM web interface helps finding the right coordinates.
 A (somewhat) stable demonstration can be executed from the `master`-branch (see Main UI).
 
 
