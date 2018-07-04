@@ -22,9 +22,9 @@ Before running a simulation, map data is needed.
 
 ### Map Data
 
-All OpenStreetMap (OSM) files need to be in the OSM XML format, as, for example, provided by the [OpenStreetMap web interface](https://www.openstreetmap.org).
-The [project's python tool `osmloader`](https://github.com/sgs-us/microtrafficsim/tree/master/tools/osmloader#openstreetmap-xml-downloader) can be used to download such map files (e.g. if your file is too large for OSM), but the OSM web interface helps finding the right coordinates.
-If you like to download bigger maps, take a look at [Geofabrik](http://download.geofabrik.de).
+All OpenStreetMap (OSM) files need to be in the OSM XML format, as, for example, provided by the [OpenStreetMap web interface](website_osm).
+The [project's python tool `osmloader`](website_osmloader) can be used to download such map files (e.g. if your file is too large for OSM), but the OSM web interface helps finding the right coordinates.
+If you like to download bigger maps, take a look at [Geofabrik](website_geofabrik).
 
 You can execute the script via
 ```shell
@@ -33,7 +33,7 @@ You can execute the script via
 where `<args>` should be `-h` at first.
 
 
-### [1D Single Laned Example](https://github.com/sgs-us/microtrafficsim/tree/master/examples/circlestreet1D#microscopic-traffic-simulation---1d-single-laned)
+### [1D Single Laned Example](website_single_laned_example)
 
 This little python-subproject is kind of the "hello world" project for a simulation of the Nagel-Schreckenberg-Model.
 It can be executed using
@@ -148,3 +148,14 @@ It will open automatically upon selection.
 | <kbd>Space</kbd>                               | Run/Pause simulation                  |
 | <kbd>&rightarrow;</kbd>                        | Advance simulation one step           |
 | <kbd>R</kbd>                                   | Reset simulation                      |
+
+
+
+
+
+
+[website_osmloader]: https://github.com/sgs-us/microtrafficsim/tree/master/tools/osmloader#openstreetmap-xml-downloader
+[website_osm]: https://www.openstreetmap.org
+[website_geofabrik]: http://download.geofabrik.de
+
+[website_single_laned_example]: https://github.com/sgs-us/microtrafficsim/tree/master/examples/circlestreet1D#microscopic-traffic-simulation---1d-single-laned
