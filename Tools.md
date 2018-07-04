@@ -2,7 +2,7 @@
 [website_osmloader]: https://github.com/sgs-us/microtrafficsim/tree/master/tools/osmloader#openstreetmap-xml-downloader
 
 
-This page should give an quick overview about all tools in this project.
+This page should give a quick overview about all tools in this project.
 The tools are sorted in alphabetical order.
 
 
