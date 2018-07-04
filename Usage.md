@@ -16,10 +16,21 @@ Additional python packages may be required depending on the executed script._
 
 Demonstrations and examples can be executed using `gradle`.
 This project contains a `gradle wrapper` file, so you don't need to install it.
+
+Before running a simulation, map data is needed.
+
+
+### Map Data
+
 All OpenStreetMap (OSM) files need to be in the OSM XML format, as, for example, provided by the [OpenStreetMap web interface](https://www.openstreetmap.org).
-The project's python tool `osmloader` can be used to download such map files (e.g. if your file is too large for OSM), but the OSM web interface helps finding the right coordinates.
+The [project's python tool `osmloader`](https://github.com/sgs-us/microtrafficsim/tree/master/tools/osmloader#openstreetmap-xml-downloader) can be used to download such map files (e.g. if your file is too large for OSM), but the OSM web interface helps finding the right coordinates.
 If you like to download bigger maps, take a look at [Geofabrik](http://download.geofabrik.de).
-A (somewhat) stable demonstration can be executed from the `master`-branch (see Main UI).
+
+You can execute the script via
+```shell
+./gradlew :tools:osmloader:run -Dexec.args="<args>"
+```
+where `<args>` should be `-h` at first.
 
 
 ### [1D Single Laned Example](https://github.com/sgs-us/microtrafficsim/tree/master/examples/circlestreet1D#microscopic-traffic-simulation---1d-single-laned)
@@ -41,10 +52,10 @@ For more information about `<args>`, set it to `-h`.
 
 The main UI provides an overview of the simulation.
 The scenario is currently fixed (random routes), however various simulation parameters, as well as the number of vehicles and the used map, can be adjusted
-
 ```shell
 ./gradlew :microtrafficsim-ui:run
 ```
+A (somewhat) stable demonstration can be executed from the `master`-branch.
 
 
 ### Fixed Simulation Example
