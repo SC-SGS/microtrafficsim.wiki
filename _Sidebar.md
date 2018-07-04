@@ -7,6 +7,7 @@
     1) [Determinism][website_determinism]
 1) [Tools][website_tools]
     1) [exfmtconv][website_exfmtconv]
+    1) [osmloader][website_exfmtconv]
 1) [Implementation Details][website_impl_details]
     1) [Nagel-Schreckenberg-Model][website_nasch]
     1) [Serialization][website_serialization]
@@ -26,6 +27,7 @@
 [website_determinism]: https://github.com/sgs-us/microtrafficsim/wiki/Validation#determinism
 [website_tools]: https://github.com/sgs-us/microtrafficsim/wiki/Tools
 [website_exfmtconv]: https://github.com/sgs-us/microtrafficsim/wiki/Tools#exfmtconv
+[website_osmloader]: https://github.com/sgs-us/microtrafficsim/wiki/Tools#osmloader
 [website_impl_details]: https://github.com/sgs-us/microtrafficsim/wiki/Implementation-Details
 [website_nasch]: https://github.com/sgs-us/microtrafficsim/wiki/Implementation-Details#nagel-schreckenberg-model
 [website_serialization]: https://github.com/sgs-us/microtrafficsim/wiki/Implementation-Details#serialization
