@@ -6,11 +6,11 @@ This page should give an quick overview about all tools in this project.
 The tools are sorted in alphabetical order.
 
 
-## [exfmtconv](website_exfmtconv)
+## [exfmtconv][website_exfmtconv]
 
 Converter to convert OpenStreetMap XML (.osm) files to the custom ExchangeFormat we use.
 
 
-## [osmloader](website_osmloader)
+## [osmloader][website_osmloader]
 
 Helps downloading `OpenStreetMap` files.

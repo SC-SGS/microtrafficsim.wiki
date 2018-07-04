@@ -22,9 +22,9 @@ Before running a simulation, map data is needed.
 
 ### Map Data
 
-All OpenStreetMap (OSM) files need to be in the OSM XML format, as, for example, provided by the [OpenStreetMap web interface](website_osm).
-The [project's python tool `osmloader`](website_osmloader) can be used to download such map files (e.g. if your file is too large for OSM), but the OSM web interface helps finding the right coordinates.
-If you like to download bigger maps, take a look at [Geofabrik](website_geofabrik).
+All OpenStreetMap (OSM) files need to be in the OSM XML format, as, for example, provided by the [OpenStreetMap web interface][website_osm].
+The [project's python tool `osmloader`][website_osmloader] can be used to download such map files (e.g. if your file is too large for OSM), but the OSM web interface helps finding the right coordinates.
+If you like to download bigger maps, take a look at [Geofabrik][website_geofabrik].
 
 You can execute the script via
 ```shell
@@ -33,7 +33,7 @@ You can execute the script via
 where `<args>` should be `-h` at first.
 
 
-### [1D Single Laned Example](website_single_laned_example)
+### [1D Single Laned Example][website_single_laned_example]
 
 This little python-subproject is kind of the "hello world" project for a simulation of the Nagel-Schreckenberg-Model.
 It can be executed using
