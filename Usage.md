@@ -3,8 +3,10 @@
 * `Gradle 4.7`  
 _Note: Gradle doesn't need to be installed if the project's `gradle wrapper` is used instead._
 * `Java 1.8.0_172`  
+`Java 1.8.0_201`  
 _Note: With higher Java version on our systems, the software doesn't run without exceptions.
 So setting the `JAVA_HOME` variable accordingly is recommended.
+It may help to add `${JAVA_HOME}/bin` to your `PATH` variable.
 You can check the version used by gradle with `./gradlew -version`.
 The entry `JVM` depends on your `JAVA_HOME` variable._
 * `python3`  
