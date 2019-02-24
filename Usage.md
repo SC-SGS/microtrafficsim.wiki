@@ -56,6 +56,8 @@ For more information about `<args>`, set it to `-h`.
 The main UI provides an overview of the simulation.
 The scenario is currently fixed (random routes), however various simulation parameters, as well as the number of vehicles and the used map, can be adjusted.
 Please know that the OSM parser needs some time to finish (for reference: a capital city like Stuttgart could take a minute).
+Per default, a small city called "Backnang" is loaded, which lays in `microtrafficsim-ui/data`.
+(_Note: The window background could flicker until the first map has loaded_)
 Some arguments are supported via cmdline.
 For further information, call the second command replacing `<args>` by `-h`.
 ```shell
@@ -63,7 +65,6 @@ For further information, call the second command replacing `<args>` by `-h`.
 ./gradlew :microtrafficsim-ui:run -Dexec.args="<args>"
 ```
 A (somewhat) stable demonstration can be executed from the `master`-branch.  
-_Note: The window background could flicker until the first map has loaded._
 
 
 ### Fixed Simulation Example
