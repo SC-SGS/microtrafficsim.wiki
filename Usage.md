@@ -55,6 +55,7 @@ For more information about `<args>`, set it to `-h`.
 
 The main UI provides an overview of the simulation.
 The scenario is currently fixed (random routes), however various simulation parameters, as well as the number of vehicles and the used map, can be adjusted.
+Please know that the OSM parser needs some time to finish (for reference: a capital city like Stuttgart could take a minute).
 Some arguments are supported via cmdline.
 For further information, call the second command replacing `<args>` by `-h`.
 ```shell
