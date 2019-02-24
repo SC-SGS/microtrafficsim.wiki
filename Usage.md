@@ -10,6 +10,7 @@ It may help to add `${JAVA_HOME}/bin` to your `PATH` variable.
 You can check the version used by gradle with `./gradlew -version`.
 The entry `JVM` depends on your `JAVA_HOME` variable._
 * `python3`  
+_Note: Since `python2` is not supported, only `python3` (and not `python` referencing `python3`) is supported._  
 _Note: Only needed for python scripts.
 Additional python packages may be required depending on the executed script._
 
@@ -53,11 +54,15 @@ For more information about `<args>`, set it to `-h`.
 ### Main UI
 
 The main UI provides an overview of the simulation.
-The scenario is currently fixed (random routes), however various simulation parameters, as well as the number of vehicles and the used map, can be adjusted
+The scenario is currently fixed (random routes), however various simulation parameters, as well as the number of vehicles and the used map, can be adjusted.
+Some arguments are supported via cmdline.
+For further information, call the second command replacing `<args>` by `-h`.
 ```shell
 ./gradlew :microtrafficsim-ui:run
+./gradlew :microtrafficsim-ui:run -Dexec.args="<args>"
 ```
-A (somewhat) stable demonstration can be executed from the `master`-branch.
+A (somewhat) stable demonstration can be executed from the `master`-branch.  
+_Note: The window background could flicker until the first map has loaded._
 
 
 ### Fixed Simulation Example
