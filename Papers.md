@@ -14,7 +14,7 @@ Das beinhaltet eine Überarbeitung der bestehenden Verkehrslogik und das Einfüh
 Im Anschluss wird auf Implementierungsdetails eingegangen und das Modell mit realen Daten verglichen, um qualitative Aussagen über den Verkehr zu machen.
 
 
-## [Microscopic Traffic Simulation](https://www.informatik.uni-stuttgart.de/studium/interessierte/bsc-studiengaenge/informatik/projekt-inf/2016-06-03/Gruppe_5.pdf)
+## [Microscopic Traffic Simulation](https://github.com/SC-SGS/microtrafficsim/blob/master/papers/Microscopic%20Traffic%20Simulation.pdf)
 
 ---
 
